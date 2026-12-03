@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/Myra-Security-GmbH/myrasec-go/v2 v2.63.0
-	github.com/caarlos0/env/v11 v11.4.1
+	github.com/caarlos0/env/v11 v11.4.2
 	github.com/joho/godotenv v1.5.1
 	github.com/miekg/dns v1.1.73
 	github.com/stretchr/testify v1.12.1
